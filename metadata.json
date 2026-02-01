@@ -1,0 +1,5 @@
+{
+  "name": "Cerberus Threat Analysis",
+  "description": "A high-end supply chain security dashboard for monitoring and analyzing software package vulnerabilities, malicious code, and dependency risks.",
+  "requestFramePermissions": []
+}

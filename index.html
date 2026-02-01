@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LLM COUNCIL - Threat Analysis</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#38bdf8",
+                        "danger": "#ff1744",
+                        "bg-deep": "#050a12",
+                        "card-dark": "#0d141f",
+                        "border-dark": "#1a2a3a",
+                        "cyan-neon": "#38bdf8",
+                        "red-neon": "#ff1744",
+                        "panel-dark": "#16252f",
+                        "input-bg": "rgba(13, 20, 31, 0.8)"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"],
+                        "sans": ["Inter", "sans-serif"],
+                        "mono": ["JetBrains Mono", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        body {
+            @apply bg-bg-deep text-slate-300 antialiased font-sans;
+            background-image: radial-gradient(#1a2a3a 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .neo-border-red {
+            border: 1px solid rgba(255, 23, 68, 0.3);
+            box-shadow: 0 0 15px rgba(255, 23, 68, 0.05);
+        }
+        .neo-border-cyan {
+            border: 1px solid rgba(0, 242, 255, 0.2);
+        }
+        .terminal-code {
+            @apply font-mono bg-black/40 p-4 rounded-lg border border-white/5 text-sm;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            @apply bg-transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            @apply bg-white/10 rounded-full;
+        }
+        input, select {
+            @apply bg-input-bg border border-border-dark rounded-xl px-4 py-3 text-white focus:border-primary focus:ring-1 focus:ring-primary/20 outline-none font-sans transition-all;
+        }
+        label {
+            @apply text-[11px] font-bold text-slate-500 uppercase tracking-widest mb-2 block;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="custom-scrollbar">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
